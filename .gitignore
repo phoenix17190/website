@@ -1,0 +1,4 @@
+# full-resolution originals stay local (they can carry GPS EXIF); only web/thumb versions are published
+photos/original/*
+!photos/original/.gitkeep
+!photos/original/*.json
